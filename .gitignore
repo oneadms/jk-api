@@ -3,6 +3,7 @@
 .zed
 .history
 upload
+*.tar
 *.exe
 *.db
 build

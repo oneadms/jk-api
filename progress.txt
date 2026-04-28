@@ -1,0 +1,3 @@
+2026-04-28
+- 移除 web/default/src/components/layout/components/footer.tsx 中“Designed and Developed by New API”页脚署名。
+- 移除 web/classic/src/components/layout/Footer.jsx 中两处“设计与开发由 New API”页脚署名。
